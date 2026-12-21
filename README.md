@@ -1,162 +1,129 @@
 
-<!--
-  HUDDAH SHEIKH | GITHUB PROFILE
-  Theme: Dark Pixel Developer / Purple Neon
--->
+<!-- PROFILE HEADER -->
 
 <div align="center">
 
-<!-- ANIMATED PIXEL ART AVATAR -->
-<img
-  src="./assets/huddah-pixel-avatar.gif"
-  width="250"
-  alt="Huddah's animated hijabi pixel-art avatar"
-/>
+<img src="./assets/huddah-pixel-avatar.gif" width="230" alt="Animated pixel-art avatar"/>
 
 <br/>
 
-<img
-  src="https://capsule-render.vercel.app/api?type=venom&color=0:10002B,50:5A189A,100:9D4EDD&height=150&section=header&text=HUDDAH%20SHEIKH&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55"
-  width="100%"
-/>
-
-# `> Hey, I'm Huddah Sheikh` 👋
-
-### AI Marketing Strategist · Agency Owner · CS50 Coder in the Making
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=BCA7FF&center=true&vCenter=true&width=600&lines=AI+%26+Marketing+Enthusiast;Building+with+Code+%26+Creativity;Turning+Ideas+Into+Digital+Experiences" alt="Animated introduction"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/AI-ENTHUSIAST-9D4EDD?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/CREATIVE-THINKER-7B2CBF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ALWAYS-LEARNING-C77DFF?style=for-the-badge"/>
-
-<br/><br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=huddahsheikh&style=flat-square&color=9D4EDD&label=PROFILE+VIEWS)](https://github.com/huddahsheikh)
+<img src="https://img.shields.io/badge/LOCATION-MALAYSIA-8B5CF6?style=for-the-badge&labelColor=171321"/>
+<img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20MARKETING%20%7C%20CODE-A78BFA?style=for-the-badge&labelColor=171321"/>
 
 </div>
 
 ---
 
-## 🖥️ 01. WHO AM I?
+## `01` — WHO AM I?
 
-```text
-╭────────────────────────────────────────╮
-│                                        │
-│  USER      : HUDDAH SHEIKH             │
-│  INTERESTS : AI / MARKETING / CODE     │
-│  LOCATION  : PAKISTAN 🇵🇰               │
-│  STATUS    : BUILDING & LEARNING       │
-│                                        │
-╰────────────────────────────────────────╯
-```
+I live at the intersection of **AI, marketing, and code.** By day I run a digital marketing agency. By night I'm debugging C programs and dreaming in algorithms.
 
-> I live at the intersection of AI, marketing, and code. By day I run a digital marketing agency. By night I'm debugging C programs and dreaming in algorithms.
-
-- 🤖 **AI Marketing Strategist** — using AI to build smarter campaigns that actually convert.
-- 🏢 **Agency Owner** — running my own digital marketing agency from Karachi 🇵🇰.
-- 🎓 **CS50 @ Harvard** — currently completing one of the world's best CS courses.
-- 🛠️ **Building my first app** — because why not ship something while learning?
-- 💡 **Mission:** Use tech to make marketing unfair (in my clients' favor).
+- 🧠 AI Marketing Strategist
+- 🚀 Agency Owner
+- 🎓 Harvard CS50 — learning computer science
+- 💻 Building my first app
+- 🌍 Mission: Use tech to make marketing unfair (in my clients' favor).
 
 ---
 
-## ⚡ 02. MY STACK
+## `02` — MY STACK
 
 <div align="center">
 
-### 🤖 AI Tools
+### ✦ AI TOOLS
 
-<img src="https://img.shields.io/badge/Artificial_Intelligence-7B2CBF?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI_Tools-9D4EDD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ChatGPT-171321?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20Tools-171321?style=for-the-badge&logo=googlegemini&logoColor=white"/>
 
-### 📈 Ads & Marketing
+### ✦ ADS & MARKETING
 
-<img src="https://img.shields.io/badge/Digital_Marketing-7B2CBF?style=for-the-badge&logo=googleanalytics&logoColor=white"/>
-<img src="https://img.shields.io/badge/Advertising-C77DFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Digital%20Marketing-171321?style=for-the-badge&logo=googleanalytics&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/Advertising-171321?style=for-the-badge&logo=meta&logoColor=white"/>
 
-### ⚙️ Automation & Productivity
+### ✦ AUTOMATION & PRODUCTIVITY
 
-<img src="https://img.shields.io/badge/Automation-7B2CBF?style=for-the-badge&logo=zapier&logoColor=white"/>
-<img src="https://img.shields.io/badge/Productivity-9D4EDD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Automation-171321?style=for-the-badge&logo= Zapier&logoColor=white"/>
+<img src="https://img.shields.io/badge/Productivity-171321?style=for-the-badge&logo=notion&logoColor=white"/>
 
-### 🎨 Design & Creative
+### ✦ DESIGN & CREATIVE
 
-<img src="https://img.shields.io/badge/Creative_Design-7B2CBF?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Visual_Content-C77DFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Canva-171321?style=for-the-badge&logo=canva&logoColor=00C4CC"/>
+<img src="https://img.shields.io/badge/Figma-171321?style=for-the-badge&logo=figma&logoColor=white"/>
 
-### 🛒 E-Commerce & Web
+### ✦ E-COMMERCE & WEB
 
-<img src="https://img.shields.io/badge/E--Commerce-7B2CBF?style=for-the-badge&logo=shopify&logoColor=white"/>
-<img src="https://img.shields.io/badge/Web_Development-9D4EDD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Shopify-171321?style=for-the-badge&logo=shopify&logoColor=7AB55C"/>
+<img src="https://img.shields.io/badge/Web%20Tools-171321?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 
-### 💻 Coding (Side Quest)
+### ✦ CODING (SIDE QUEST)
 
-<img src="https://img.shields.io/badge/C-7B2CBF?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/CS50-C77DFF?style=for-the-badge&logo=edx&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-9D4EDD?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-171321?style=for-the-badge&logo=c&logoColor=A8B9CC"/>
+<img src="https://img.shields.io/badge/GitHub-171321?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/CS50-171321?style=for-the-badge&logo=edx&logoColor=A78BFA"/>
 
 </div>
 
 ---
 
-## 🧰 03. TOOLS & APPLICATIONS
+## `03` — CURRENTLY IN MY WORKSPACE
 
 <div align="center">
 
-| CATEGORY | TOOLS |
-|:---:|:---:|
-| 🤖 AI | AI tools · ChatGPT |
-| 📈 Marketing | Digital marketing · Advertising |
-| ⚙️ Automation | Automation · Productivity tools |
-| 🎨 Design | Canva · Figma |
-| 🛒 E-Commerce | Shopify · Web tools |
-| 💻 Development | C · GitHub · CS50 |
-
-</div>
-
----
-
-## 🚀 04. WHAT I'M UP TO
-
-<div align="center">
-
-| CURRENTLY WORKING ON | STATUS |
+| PROJECT / ACTIVITY | STATUS |
 |:---|:---:|
-| 📖 Harvard CS50 | ![Progress](https://img.shields.io/badge/IN_PROGRESS-9D4EDD?style=flat-square) |
-| 🛠️ Building my first app | ![Planning](https://img.shields.io/badge/PLANNING-C77DFF?style=flat-square) |
-| 🤖 AI-powered marketing campaigns | ![Active](https://img.shields.io/badge/ACTIVE-238636?style=flat-square) |
-| 📈 Growing my agency | ![Active](https://img.shields.io/badge/ACTIVE-238636?style=flat-square) |
+| Harvard CS50 | 🟣 In Progress |
+| Building my first app | 🟡 Planning |
+| AI-powered marketing campaigns | 🟢 Active |
+| Growing my agency | 🟢 Active |
 
 </div>
 
 ---
 
-## 🌐 05. LET'S CONNECT
+## `04` — BEYOND THE SCREEN
 
 <div align="center">
 
-<a href="https://www.pinterest.com/huddahsheikh/">
-<img src="https://img.shields.io/badge/Pinterest-7B2CBF?style=for-the-badge&logo=pinterest&logoColor=white"/>
-</a>
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="260" alt="Pixel-style workspace animation"/>
+
+*Creating, experimenting, learning, and building things that matter.*
+
+</div>
+
+---
+
+## `05` — LET'S CONNECT
+
+<div align="center">
 
 <a href="https://www.linkedin.com/in/huddah-sheikh-144b621a9/">
-<img src="https://img.shields.io/badge/LinkedIn-9D4EDD?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-171321?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+</a>
+
+<a href="https://www.pinterest.com/huddahsheikh/">
+<img src="https://img.shields.io/badge/Pinterest-171321?style=for-the-badge&logo=pinterest&logoColor=E60023"/>
 </a>
 
 <a href="https://github.com/huddahsheikh">
-<img src="https://img.shields.io/badge/GitHub-C77DFF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-171321?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### 💜 "I don't just market brands. I engineer growth with AI."
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1000&color=BCA7FF&center=true&vCenter=true&width=650&lines=I+don't+just+market+brands.;I+engineer+growth+with+AI." alt="Animated quote"/>
 
-<br/>
+</div>
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,50:5A189A,100:10002B&height=120&section=footer"
-  width="100%"
-/>
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6D28D9&height=100&section=footer" width="100%"/>
+
+<sub>Built with curiosity, creativity & a little bit of code.</sub>
 
 </div>
