@@ -1,24 +1,25 @@
 
-<!-- ================================================== -->
-<!--                    HERO                            -->
-<!-- ================================================== -->
+<!-- ===================================================== -->
+<!--                    ANIMATED HEADER                    -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-  <img src="./assets/huddah-pixel-avatar.gif" width="180" alt="Huddah's animated pixel avatar"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:211A31,50:593B91,100:9B7BCE&height=180&section=header&text=Huddah%20Sheikh&fontSize=42&fontColor=F5F0FF&fontAlignY=38&animation=fadeIn" width="100%" alt="Huddah Sheikh animated header"/>
 
-  <h1>Huddah Sheikh</h1>
+<br/>
 
-  <h3>🤖 AI Marketing Strategist · 🏢 Agency Owner · 💻 CS50 Coder in the Making</h3>
+<img src="./assets/huddah-pixel-avatar.gif" width="185" alt="Huddah's animated pixel avatar"/>
 
-  <br/>
+<br/><br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B69CFF&center=true&vCenter=true&width=650&lines=AI+Marketing+Strategist+%F0%9F%A4%96;Digital+Agency+Owner+%F0%9F%8F%A2;Harvard+CS50+Student+%F0%9F%8E%93;Building+my+first+app+%F0%9F%9A%80" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=850&color=B69CFF&center=true&vCenter=true&width=700&height=55&lines=AI+Marketing+Strategist+%F0%9F%A4%96;Digital+Agency+Owner+%F0%9F%8F%A2;Harvard+CS50+Student+%F0%9F%8E%93;Building+my+first+app+%F0%9F%9A%80;Always+learning.+Always+building." alt="Animated roles"/>
 
-  <br/><br/>
+<br/><br/>
 
-  <img src="https://img.shields.io/badge/LOCATION-MALAYSIA-211A31?style=for-the-badge&labelColor=7952B5"/>
-  <img src="https://img.shields.io/badge/INTERESTS-AI%20%7C%20MARKETING%20%7C%20TECH-211A31?style=for-the-badge&labelColor=7952B5"/>
+<img src="https://img.shields.io/badge/LOCATION-MALAYSIA-211A31?style=for-the-badge&labelColor=7952B5"/>
+&nbsp;
+<img src="https://img.shields.io/badge/INTERESTS-AI%20%7C%20MARKETING%20%7C%20TECH-211A31?style=for-the-badge&labelColor=7952B5"/>
 
 </div>
 
@@ -26,15 +27,15 @@
 
 ---
 
-<!-- ================================================== -->
-<!--                    ABOUT ME                         -->
-<!-- ================================================== -->
+<!-- ===================================================== -->
+<!--                       ABOUT ME                        -->
+<!-- ===================================================== -->
 
 <h2 align="center">🧠 Who Am I?</h2>
 
 <br/>
 
-> I live at the intersection of **AI, marketing, and code.** By day I run a digital marketing agency. By night I'm debugging C programs and dreaming in algorithms.
+I live at the intersection of **AI, marketing, and code.** By day I run a digital marketing agency. By night I'm debugging C programs and dreaming in algorithms.
 
 - 🤖 **AI Marketing Strategist** — using AI to build smarter campaigns that actually convert
 - 🏢 **Agency Owner** — running my own digital marketing agency
@@ -44,16 +45,22 @@
 
 <br/>
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1200&color=9B7BCE&center=true&vCenter=true&width=600&lines=Curiosity+drives+innovation.;Creativity+turns+ideas+into+reality.;Technology+makes+it+possible." alt="Animated personal motto"/>
+
+</div>
+
 ---
 
-<!-- ================================================== -->
-<!--                    MY STACK                         -->
-<!-- ================================================== -->
+<!-- ===================================================== -->
+<!--                       MY STACK                        -->
+<!-- ===================================================== -->
 
 <h2 align="center">⚡ My Stack</h2>
 
 <p align="center">
-  <sub>The tools and platforms I work with across AI, marketing, creativity and technology.</sub>
+  <sub>The tools and platforms I use across AI, marketing, automation, design and development.</sub>
 </p>
 
 <br/>
@@ -125,53 +132,87 @@
 
 ---
 
-<!-- ================================================== -->
-<!--                  WHAT I'M UP TO                     -->
-<!-- ================================================== -->
+<!-- ===================================================== -->
+<!--                    CURRENT PROJECTS                   -->
+<!-- ===================================================== -->
 
 <h2 align="center">🚀 What I'm Up To</h2>
 
 <p align="center">
-  <sub>Things I'm currently learning, building and working on.</sub>
+  <sub>A glimpse into what I'm currently learning, building and working on.</sub>
 </p>
 
 <br/>
 
-| Right Now | Status |
-|:---|:---:|
-| 📖 Harvard CS50 | 🔥 In Progress |
-| 🛠️ Building my first app | ⚙️ Planning |
-| 🤖 AI-powered marketing campaigns | ✅ Active |
-| 📈 Growing my agency | ✅ Active |
+<table width="100%">
+  <tr>
+    <th align="left">CURRENTLY</th>
+    <th align="right">STATUS</th>
+  </tr>
+  <tr>
+    <td>📖 <b>Harvard CS50</b></td>
+    <td align="right">🔥 In Progress</td>
+  </tr>
+  <tr>
+    <td>🛠️ <b>Building my first app</b></td>
+    <td align="right">⚙️ Planning</td>
+  </tr>
+  <tr>
+    <td>🤖 <b>AI-powered marketing campaigns</b></td>
+    <td align="right">✅ Active</td>
+  </tr>
+  <tr>
+    <td>📈 <b>Growing my agency</b></td>
+    <td align="right">✅ Active</td>
+  </tr>
+</table>
 
 <br/>
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2800&pause=900&color=B69CFF&center=true&vCenter=true&width=550&lines=%24+learning...;%24+experimenting...;%24+building+something+new...;%24+process+complete_%22" alt="Animated terminal sequence"/>
+
+</div>
+
 ---
 
-<!-- ================================================== -->
-<!--                  LET'S CONNECT                      -->
-<!-- ================================================== -->
+<!-- ===================================================== -->
+<!--                     LET'S CONNECT                     -->
+<!-- ===================================================== -->
 
 <h2 align="center">🌐 Let's Connect</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/huddah-sheikh-144b621a9/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-211A31?style=for-the-badge&logo=linkedin&logoColor=B69CFF"/>
-  </a>
-  &nbsp;
-  <a href="https://www.pinterest.com/huddahsheikh/" target="_blank">
-    <img src="https://img.shields.io/badge/Pinterest-211A31?style=for-the-badge&logo=pinterest&logoColor=B69CFF"/>
-  </a>
+  Always open to new ideas, meaningful collaborations and opportunities to create something impactful.
 </p>
 
 <br/>
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=B69CFF&center=true&vCenter=true&width=650&lines=I+don't+just+market+brands.;I+engineer+growth+with+AI." alt="Animated closing quote"/>
+<a href="https://www.linkedin.com/in/huddah-sheikh-144b621a9/">
+<img src="https://img.shields.io/badge/LinkedIn-211A31?style=for-the-badge&logo=linkedin&logoColor=B69CFF" alt="LinkedIn"/>
+</a>
 
-  <br/><br/>
+<a href="https://www.pinterest.com/huddahsheikh/">
+<img src="https://img.shields.io/badge/Pinterest-211A31?style=for-the-badge&logo=pinterest&logoColor=B69CFF" alt="Pinterest"/>
+</a>
 
-  <sub>⚡ Designed with curiosity. Built with creativity. Powered by code.</sub>
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=B69CFF&center=true&vCenter=true&width=650&lines=I+don't+just+market+brands.;I+engineer+growth+with+AI." alt="Animated closing quote"/>
+
+<br/><br/>
+
+<sub>Designed with curiosity. Built with creativity. Powered by code.</sub>
 
 </div>
+
+<br/>
+
+<!-- ===================================================== -->
+<!--                    ANIMATED FOOTER                    -->
+<!-- ===================================================== -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B7BCE,50:593B91,100:211A31&height=110&section=footer" width="100%" alt="Purple animated footer"/>
