@@ -1,11 +1,12 @@
 
 <div align="center">
 
-<img src="./assets/huddah-pixel-avatar.png" width="220" alt="Huddah pixel art developer avatar"/>
+<!-- ANIMATED PIXEL HIJABI AVATAR -->
+<img src="./assets/huddah-pixel-avatar.gif" width="230" alt="Huddah animated pixel-art avatar"/>
 
 # `> Hey, I'm Huddah Sheikh` 👋
 
-### 🤖 AI Marketing Strategist · 🏢 Agency Owner · 💻 CS50 Coder in the Making
+### AI Marketing Strategist · Agency Owner · CS50 Coder in the Making
 
 <img src="https://img.shields.io/badge/AI-ENTHUSIAST-9B5DE5?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/BUILDING-IN_PUBLIC-C77DFF?style=for-the-badge"/>
@@ -31,14 +32,29 @@
 
 <div align="center">
 
-| CATEGORY | MY INTERESTS |
-|:---:|:---:|
-| 🤖 **AI Tools** | <img src="https://img.shields.io/badge/AI-9B5DE5?style=flat-square"/> |
-| 📈 **Ads & Marketing** | <img src="https://img.shields.io/badge/MARKETING-C77DFF?style=flat-square"/> |
-| ⚙️ **Automation & Productivity** | <img src="https://img.shields.io/badge/AUTOMATION-7B2CBF?style=flat-square"/> |
-| 🎨 **Design & Creative** | <img src="https://img.shields.io/badge/DESIGN-9B5DE5?style=flat-square"/> |
-| 🛒 **E-Commerce & Web** | <img src="https://img.shields.io/badge/ECOMMERCE-C77DFF?style=flat-square"/> |
-| 💻 **Coding (Side Quest)** | <img src="https://img.shields.io/badge/CODING-7B2CBF?style=flat-square"/> |
+### 🤖 AI Tools
+
+<img src="https://img.shields.io/badge/AI-9B5DE5?style=for-the-badge&logo=openai&logoColor=white"/>
+
+### 📈 Ads & Marketing
+
+<img src="https://img.shields.io/badge/MARKETING-C77DFF?style=for-the-badge&logo=googleanalytics&logoColor=white"/>
+
+### ⚙️ Automation & Productivity
+
+<img src="https://img.shields.io/badge/AUTOMATION-7B2CBF?style=for-the-badge&logo=zapier&logoColor=white"/>
+
+### 🎨 Design & Creative
+
+<img src="https://img.shields.io/badge/DESIGN-9B5DE5?style=for-the-badge&logo=figma&logoColor=white"/>
+
+### 🛒 E-Commerce & Web
+
+<img src="https://img.shields.io/badge/ECOMMERCE-C77DFF?style=for-the-badge&logo=shopify&logoColor=white"/>
+
+### 💻 Coding (Side Quest)
+
+<img src="https://img.shields.io/badge/CODING-7B2CBF?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
 
@@ -66,9 +82,11 @@
 <a href="https://www.pinterest.com/huddahsheikh/">
 <img src="https://img.shields.io/badge/Pinterest-9B5DE5?style=for-the-badge&logo=pinterest&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/huddah-sheikh-144b621a9/">
 <img src="https://img.shields.io/badge/LinkedIn-C77DFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="https://github.com/huddahsheikh">
 <img src="https://img.shields.io/badge/GitHub-7B2CBF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
@@ -77,7 +95,8 @@
 
 ### ⚡ "I don't just market brands. I engineer growth with AI." ⚡
 
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=7B2CBF&height=100&section=footer" width="100%"/>
 
 </div>
-<img width="593" height="1117" alt="huddah-pixel-avatar" src="https://github.com/user-attachments/assets/cfdc8bbc-ded7-4cbd-ae96-35da07fa8cab" />
