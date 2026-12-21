@@ -1,203 +1,240 @@
 
-<!-- ================= HERO ================= -->
+<!-- ===================================================== -->
+<!--                    HERO SECTION                       -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img src="./assets/huddah-pixel-avatar.gif" width="190" alt="Animated pixel avatar"/>
+  <img src="./assets/huddah-pixel-avatar.gif" width="180" alt="Animated pixel avatar"/>
+
+  <h1>Huddah Sheikh</h1>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1000&color=B69CFF&center=true&vCenter=true&width=650&lines=AI+Marketing+Strategist;Agency+Owner;Computer+Science+Student;Turning+Ideas+Into+Intelligent+Solutions" alt="Animated introduction"/>
+
+  <br/>
+
+  <p>
+    <img src="https://img.shields.io/badge/LOCATION-MALAYSIA-211A31?style=flat-square&labelColor=7952B5"/>
+    <img src="https://img.shields.io/badge/INTERESTS-AI%20%7C%20MARKETING%20%7C%20TECH-211A31?style=flat-square&labelColor=7952B5"/>
+  </p>
+
+</div>
 
 <br/>
 
-# Huddah Sheikh
+---
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=B69CFF&center=true&vCenter=true&width=650&lines=AI+%26+Marketing+Enthusiast;Computer+Science+Student;Building+Ideas+Into+Reality;Learning%2C+Creating%2C+Experimenting." alt="Animated introduction"/>
+<!-- ===================================================== -->
+<!--                    ABOUT ME                            -->
+<!-- ===================================================== -->
+
+<h2 align="center">01 &nbsp; / &nbsp; About Me</h2>
 
 <br/>
 
-<img src="https://img.shields.io/badge/LOCATION-MALAYSIA-171321?style=flat-square&labelColor=6D42B8"/>
-<img src="https://img.shields.io/badge/INTERESTS-AI%20%7C%20MARKETING%20%7C%20TECH-171321?style=flat-square&labelColor=6D42B8"/>
+I live at the intersection of **AI, marketing, and code.** By day I run a digital marketing agency. By night I'm debugging C programs and dreaming in algorithms.
 
-<br/><br/>
+I enjoy exploring how technology and creativity can come together to solve problems, build smarter businesses, and create meaningful digital experiences.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=huddahsheikh&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS)](https://github.com/huddahsheikh)
-
-</div>
-
----
-
-<!-- ================= ABOUT ================= -->
-
-<div align="center">
-
-## ABOUT ME
-
-</div>
-
-<div align="center">
-
-```text
-┌──────────────────────────────────────────────┐
-│  $ whoami                                    │
-│                                              │
-│  I live at the intersection of AI,           │
-│  marketing, and code.                        │
-│                                              │
-│  By day I run a digital marketing agency.    │
-│  By night I'm debugging C programs and       │
-│  dreaming in algorithms.                    │
-│                                              │
-│  $ location                                  │
-│  Malaysia                                    │
-│                                              │
-│  $ status                                    │
-│  Always learning. Always building.           │
-└──────────────────────────────────────────────┘
-```
-
-</div>
-
-### A little more about me
-
-- 🧠 AI Marketing Strategist
-- 🚀 Agency Owner
-- 🎓 Harvard CS50 — learning computer science
-- 💻 Building my first app
-- 🌍 Mission: Use tech to make marketing unfair (in my clients' favor).
-
----
-
-<!-- ================= STACK ================= -->
-
-<div align="center">
-
-## MY STACK
-
-<sub>Tools, platforms and technologies I explore and work with.</sub>
-
-</div>
+<br/>
 
 <table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### ◈ AI TOOLS
-
-<img src="https://img.shields.io/badge/ChatGPT-211A31?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-211A31?style=flat-square&logo=googlegemini&logoColor=B69CFF"/>
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ ADS & MARKETING
-
-<img src="https://img.shields.io/badge/Digital%20Marketing-211A31?style=flat-square&logo=googleanalytics&logoColor=B69CFF"/>
-<img src="https://img.shields.io/badge/Meta-211A31?style=flat-square&logo=meta&logoColor=white"/>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### ◈ AUTOMATION & PRODUCTIVITY
-
-<img src="https://img.shields.io/badge/Automation-211A31?style=flat-square&logo=zapier&logoColor=B69CFF"/>
-<img src="https://img.shields.io/badge/Notion-211A31?style=flat-square&logo=notion&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ DESIGN & CREATIVE
-
-<img src="https://img.shields.io/badge/Canva-211A31?style=flat-square&logo=canva&logoColor=00C4CC"/>
-<img src="https://img.shields.io/badge/Figma-211A31?style=flat-square&logo=figma&logoColor=white"/>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### ◈ E-COMMERCE & WEB
-
-<img src="https://img.shields.io/badge/Shopify-211A31?style=flat-square&logo=shopify&logoColor=7AB55C"/>
-<img src="https://img.shields.io/badge/Web%20Development-211A31?style=flat-square&logo=googlechrome&logoColor=B69CFF"/>
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ CODING (SIDE QUEST)
-
-<img src="https://img.shields.io/badge/C-211A31?style=flat-square&logo=c&logoColor=A8B9CC"/>
-<img src="https://img.shields.io/badge/GitHub-211A31?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/CS50-211A31?style=flat-square&logo=edx&logoColor=B69CFF"/>
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 &nbsp; AI Marketing Strategist</h3>
+      Using AI to build smarter campaigns that actually convert.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏢 &nbsp; Agency Owner</h3>
+      Running my own digital marketing agency.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 &nbsp; CS50 @ Harvard</h3>
+      Currently completing one of the world's best CS courses.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛠️ &nbsp; Building My First App</h3>
+      Because why not ship something while learning?
+    </td>
+  </tr>
 </table>
-
----
-
-<!-- ================= CURRENTLY WORKING ON ================= -->
-
-<div align="center">
-
-## CURRENTLY WORKING ON
-
-<sub>A snapshot of what is happening in my workspace.</sub>
-
-<br/><br/>
-
-</div>
-
-<table width="100%">
-<tr>
-<td>🎓 **Harvard CS50**</td>
-<td align="right">🟣 IN PROGRESS</td>
-</tr>
-<tr>
-<td>💻 **Building my first app**</td>
-<td align="right">🟡 PLANNING</td>
-</tr>
-<tr>
-<td>🤖 **AI-powered marketing campaigns**</td>
-<td align="right">🟢 ACTIVE</td>
-</tr>
-<tr>
-<td>🚀 **Growing my agency**</td>
-<td align="right">🟢 ACTIVE</td>
-</tr>
-</table>
-
----
-
-<!-- ================= CONNECT ================= -->
-
-<div align="center">
-
-## LET'S CONNECT
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1000&color=B69CFF&center=true&vCenter=true&width=550&lines=Always+open+to+new+ideas.;Let's+build+something+meaningful." alt="Animated connection message"/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/huddah-sheikh-144b621a9/">
-<img src="https://img.shields.io/badge/LinkedIn-211A31?style=for-the-badge&logo=linkedin&logoColor=9B7BFF"/>
-</a>
-
-<a href="https://www.pinterest.com/huddahsheikh/">
-<img src="https://img.shields.io/badge/Pinterest-211A31?style=for-the-badge&logo=pinterest&logoColor=E60023"/>
-</a>
-
-<a href="https://github.com/huddahsheikh">
-<img src="https://img.shields.io/badge/GitHub-211A31?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**"I don't just market brands. I engineer growth with AI."**
 
 <br/>
 
-<sub>Designed with curiosity, creativity and a little bit of code.</sub>
+<div align="center">
+
+  <i>"Use technology to make marketing unfair — in my clients' favor."</i>
+
+</div>
+
+<br/>
+
+---
+
+<!-- ===================================================== -->
+<!--                    MY STACK                            -->
+<!-- ===================================================== -->
+
+<h2 align="center">02 &nbsp; / &nbsp; My Stack</h2>
+
+<p align="center">
+  <sub>The tools, platforms and technologies behind my work and learning journey.</sub>
+</p>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 &nbsp; AI Tools</h3>
+      <sub>Artificial intelligence, intelligent assistants and AI-powered solutions.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/EXPLORE-7952B5?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 &nbsp; Ads & Marketing</h3>
+      <sub>Digital strategy, campaign management, advertising and growth.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/CREATE-7952B5?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ &nbsp; Automation & Productivity</h3>
+      <sub>Workflow automation, productivity systems and smarter processes.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/OPTIMIZE-7952B5?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 &nbsp; Design & Creative</h3>
+      <sub>Visual communication, creative direction and digital design.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/DESIGN-7952B5?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 &nbsp; E-Commerce & Web</h3>
+      <sub>Online business, digital platforms and web experiences.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/BUILD-7952B5?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 &nbsp; Coding (Side Quest)</h3>
+      <sub>Programming, computer science and turning ideas into applications.</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/LEARN-7952B5?style=flat-square"/>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+<!-- ===================================================== -->
+<!--                  CURRENT ACTIVITIES                    -->
+<!-- ===================================================== -->
+
+<h2 align="center">03 &nbsp; / &nbsp; What I'm Up To</h2>
+
+<p align="center">
+  <sub>A little look into what I'm learning, building and working on.</sub>
+</p>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <th align="left">CURRENT FOCUS</th>
+    <th align="right">STATUS</th>
+  </tr>
+  <tr>
+    <td>
+      <b>📖 &nbsp; Harvard CS50</b>
+      <br/>
+      <sub>Building my computer science foundations.</sub>
+    </td>
+    <td align="right">🟣 &nbsp; In Progress</td>
+  </tr>
+  <tr>
+    <td>
+      <b>🛠️ &nbsp; Building My First App</b>
+      <br/>
+      <sub>Planning and developing my first application.</sub>
+    </td>
+    <td align="right">🟡 &nbsp; Planning</td>
+  </tr>
+  <tr>
+    <td>
+      <b>🤖 &nbsp; AI-Powered Marketing Campaigns</b>
+      <br/>
+      <sub>Exploring smarter marketing workflows and solutions.</sub>
+    </td>
+    <td align="right">🟢 &nbsp; Active</td>
+  </tr>
+  <tr>
+    <td>
+      <b>📈 &nbsp; Growing My Agency</b>
+      <br/>
+      <sub>Developing digital marketing services and expanding my work.</sub>
+    </td>
+    <td align="right">🟢 &nbsp; Active</td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+<!-- ===================================================== -->
+<!--                    LET'S CONNECT                       -->
+<!-- ===================================================== -->
+
+<h2 align="center">04 &nbsp; / &nbsp; Let's Connect</h2>
+
+<p align="center">
+  I'm always open to interesting ideas, meaningful collaborations and opportunities to create something impactful.
+</p>
+
+<br/>
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/huddah-sheikh-144b621a9/">
+    <img src="https://img.shields.io/badge/LinkedIn-211A31?style=for-the-badge&logo=linkedin&logoColor=B69CFF" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://www.pinterest.com/huddahsheikh/">
+    <img src="https://img.shields.io/badge/Pinterest-211A31?style=for-the-badge&logo=pinterest&logoColor=E60023" alt="Pinterest"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/huddahsheikh">
+    <img src="https://img.shields.io/badge/GitHub-211A31?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  </a>
+
+  <br/><br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1200&color=B69CFF&center=true&vCenter=true&width=650&lines=I+don't+just+market+brands.;I+engineer+growth+with+AI." alt="Animated closing quote"/>
+
+  <br/><br/>
+
+  <sub>Designed with curiosity. Built with creativity. Powered by code.</sub>
+
+</div>
+
+<br/>
+
+<!-- ===================================================== -->
+<!--                    FOOTER                               -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=7952B5&height=2&section=footer" width="100%"/>
+
+  <sub>© Huddah Sheikh · Malaysia</sub>
 
 </div>
